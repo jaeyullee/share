@@ -1,5 +1,22 @@
 # RHOAI 변경 이력 (CHANGELOG)
 
+## 2026-12-06
+
+### 🆕 신규 (6)
+- **llm-d-router** [self-managed 3.4] GA ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **llm-d-router** [self-managed 3.5] GA ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **llm-d-router** [self-managed 3.4] GA ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **llm-d-router** [self-managed 3.5] GA ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **AutoRAG** [self-managed 3.4] TP ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **AutoRAG** [self-managed 3.5] TP ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+
+### 🗑️ 문서에서 제거 (4)
+- **Distributed Inference with llm-d** [self-managed 3.4] GA (was GA) ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Distributed Inference with llm-d** [self-managed 3.5] GA (was GA) ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Distributed Inference with llm-d** [self-managed 3.4] GA (was GA) ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Distributed Inference with llm-d** [self-managed 3.5] GA (was GA) ⚠️rename? — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+
+
 ## 2026-11-26
 
 ### 🆕 신규 (17)
