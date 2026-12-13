@@ -1,5 +1,12 @@
 # RHOAI 변경 이력 (CHANGELOG)
 
+## 2026-12-13
+
+### 🔁 이름 변경 추정 (2)
+- **llm-d-router → Distributed inference with llm-d** [self-managed 3.4] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **llm-d-router → Distributed inference with llm-d** [self-managed 3.5] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+
+
 ## 2026-12-06
 
 ### 🆕 신규 (6)
