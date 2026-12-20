@@ -1,5 +1,268 @@
 # RHOAI 변경 이력 (CHANGELOG)
 
+## 2026-12-20
+
+### 🆕 신규 (127)
+- **Monitor cluster queue utilization for Kueue accelerator quotas** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#new-feature-3-6-ga-monitor-cluster-queue-utilization-for-kueue-accelerator-quotas)  
+    근거: Cluster administrators can monitor Kueue accelerator resource distribution and queue quotas from the Cluster queue utilization tab on the Infrastructure page in the OpenShift AI dashboard.
+- **Connection verification** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#new-feature-3-6-ga-monitor-cluster-queue-utilization-for-kueue-accelerator-quotas)  
+    근거: Connection verification is now generally available.
+- **DataScienceCluster v3 API** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-core-platform-new-features-and-enhancements)  
+    근거: OpenShift AI 3.6 introduces version 3 of the DataScienceCluster (DSC) API, datasciencecluster.opendatahub.io/v3 , which reorganizes the configuration of several platform components.
+- **Red Hat AI Python index path for OpenShift AI 3.6** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-core-platform-new-features-and-enhancements)  
+    근거: Python packages for OpenShift AI 3.6 are published to a release-specific path on the Red Hat AI Python index.
+- **Operator-managed network policies improve workload isolation** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-core-platform-new-features-and-enhancements)  
+    근거: Red Hat OpenShift AI 3.6 introduces NetworkPolicy resources for all Red Hat OpenShift AI-managed operand workloads.
+- **DataScienceCluster API v3** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-b14f8ebd-c7bc-48be-b727-c089f0a89458)  
+    근거: Llama Stack Operator spec.components.llamastackoperator (Removed) Replaced by OGX ( ogx ), which reached GA in RHOAI 3.5.
+- **Network Policies for RHOAI Operands** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-hub-new-features-and-enhancements)  
+    근거: RHOAI 3.6 introduces runtime-reconciled NetworkPolicies for all RHOAI-managed operand workloads.
+- **Dashboard blocks deployment of the MCP server for Red Hat OpenShift without an MCP gateway with guardrails** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-hub-new-features-and-enhancements)  
+    근거: The Red Hat OpenShift AI dashboard disables the Deploy action for the MCP server for Red Hat OpenShift in the MCP Catalog when no MCP gateway with guardrails is available.
+- **MCP Lifecycle Operator is generally available** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-hub-new-features-and-enhancements)  
+    근거: The MCP Lifecycle Operator, which deploys and manages Model Context Protocol (MCP) servers as workloads on Red Hat OpenShift, is generally available in Red Hat OpenShift AI 3.6.
+- **The Model Catalog has two default categories** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-hub-new-features-and-enhancements)  
+    근거: The AI Hub Model Catalog groups shipped models into two default categories, Red Hat Validated Models and Other Models .
+- **Kubeflow Pipelines support GRPO fine-tuning with LoRA** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#enhancement-3-6-ga-kubeflow-pipelines-support-grpo-fine-tuning-with-lora)  
+    근거: You can fine-tune language models using reinforcement learning by running a GRPO LoRA fine-tuning pipeline.
+- **The LightEval provider is available in EvalHub** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: With this release, you can run fully supported evaluation jobs directly through the EvalHub REST API, receiving standardized evaluation cards and environment card reports.
+- **EvalHub supports Kubernetes-native lifecycle events** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: EvalHub now emits Kubernetes events and applies status labels and annotations to Kubernetes Job resources when an evaluation starts, completes, fails, or breaches a threshold.
+- **Monitor models with the Python-native TrustyAI service** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: The TrustyAI service is now a fully Python-native implementation that replaces the Java-based core.
+- **Inspect AI evaluation provider is available in EvalHub** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: EvalHub provides the AI Safety Institute (AISI) Inspect AI evaluation provider.
+- **PostgreSQL storage backend for TrustyAI** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: TrustyAI now supports PostgreSQL as an SQL storage backend alongside MariaDB.
+- **Support for Hugging Face Hub datasets in EvalHub** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: EvalHub now supports Hugging Face Hub as a storage source for evaluation datasets and benchmark artifacts.
+- **Git repositories as EvalHub evaluation data sources** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: You can submit EvalHub evaluation jobs by using a Git repository, in addition to S3 and a persistent volume claim (PVC), as the source for test data.
+- **View metric result types in EvalHub job results** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: The EvalHub API GET /api/v1/evaluations/jobs/{id} response includes a metrics_schema array alongside the existing metrics map.
+- **Preconfigured guardrail configurations in NeMo Guardrails** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: NeMo Guardrails now provides preconfigured guardrail configurations for common safety use cases, such as jailbreak detection, prompt injection detection, and sensitive data filtering.
+- **Configurable external route creation for NeMo Guardrails** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-07a4754b-63e6-46bf-962d-cf43a2c3fa8b)  
+    근거: You can configure whether an external OpenShift Route is created for NeMo Guardrails deployments by using the new spec.exposeRoute:
+- **AutoML is generally available** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#automl-new-features-and-enhancements)  
+    근거: AutoML is generally available in OpenShift AI 3.6.
+- **AutoML experiment notebooks for new training runs** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#automl-new-features-and-enhancements)  
+    근거: You can download an experiment notebook from an AutoML run to review its configuration, change the input data or parameters, and submit another training run through AI Pipelines.
+- **Large tabular data inputs for AutoML** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#automl-new-features-and-enhancements)  
+    근거: You can train AutoML classification and regression models from large CSV files in S3-compatible object storage.
+- **Separate test data for AutoML model evaluation** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#automl-new-features-and-enhancements)  
+    근거: You can evaluate AutoML models with a test CSV file that is separate from the training input.
+- **AutoRAG is generally available** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#autorag-new-features-and-enhancements)  
+    근거: AutoRAG is generally available in OpenShift AI 3.6.
+- **Models-as-a-Service integration in AutoRAG** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#autorag-new-features-and-enhancements)  
+    근거: You can select foundation and embedding models available through Models-as-a-Service (MaaS) when creating an AutoRAG optimization run.
+- **Text extraction from scanned documents and images in AutoRAG** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#autorag-new-features-and-enhancements)  
+    근거: You can use scanned PDFs and JPG, JPEG, PNG, TIFF, and TIF images as source material for AutoRAG without manually extracting their text.
+- **Audio files as AutoRAG source material** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#autorag-new-features-and-enhancements)  
+    근거: You can include MP3, WAV, and M4A recordings in AutoRAG source material.
+- **Observability for tool calling through Distributed Inference with llm-d** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-new-features-and-enhancements)  
+    근거: Tool-calling observability is generally available in Red Hat OpenShift AI 3.6.
+- **llm-d: Hierarchical KV Cache Tiering (GPU CPU POSIX File System)** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-new-features-and-enhancements)  
+    근거: Platform Operators can configure KV cache to span three storage tiers:
+- **P/D Disaggregation for llm-d on OpenShift + NVIDIA - Infiniband** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-new-features-and-enhancements)  
+    근거: Platform Operators can assign prefill and decode phases to separate pod pools on OpenShift with NVIDIA GPUs, each independently scaled and resource-configured.
+- **Implement batch inference compatible with OpenAI batch APIs in llm-d** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-new-features-and-enhancements)  
+    근거: Distributed Inference with llm-d now supports batch inference via the OpenAI-compatible /v1/batches API, enabling clients to submit large volumes of requests asynchronously and retrieve results on their own schedule without maintaining an active connection.
+- **llm-d support for Vera Rubin, ConnectX-9 RDMA** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-new-features-and-enhancements)  
+    근거: Platform Operators can serve large language models on NVIDIA Vera Rubin NVL72 with Day 0 support.
+- **Distributed tracing extended to Models-as-a-Service** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-new-features-and-enhancements)  
+    근거: Platform Operators can trace a single inference request end-to-end across Models-as-a-Service (MaaS), the endpoint picker (EPP), and vLLM as one connected trace in Tempo, making it easier to pinpoint where a request spends its time or where it fails.
+- **KServe client request audit logging — LLMInferenceService** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-new-features-and-enhancements)  
+    근거: You can now enable audit logging for LLMInferenceService workloads exposed via Gateway API.
+- **Governed feature access for AI agents with Feast MCP** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#new-feature-3-6-ga-governed-feature-access-for-ai-agents-with-feast-mcp)  
+    근거: In Red Hat OpenShift AI 3.6, you can connect MCP-compatible AI agents to Feature Store through the Feast Model Context Protocol (MCP) server.
+- **Gen AI Studio is generally available** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#gen-ai-studio-new-features-and-enhancements)  
+    근거: Gen AI Studio is now generally available in OpenShift AI 3.6.
+- **Support for OGX on IBM Z and IBM LinuxONE** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-ccdf3546-d911-4f29-a0e3-a7a2b25fc1e3)  
+    근거: OGX is now supported on IBM Z and IBM LinuxONE (s390x) for inference functionality.
+- **TLS profile support for Kubeflow Trainer** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#new-feature-3-6-ga-tls-profile-support-for-kubeflow-trainer)  
+    근거: In Red Hat OpenShift AI 3.6, Kubeflow Trainer supports TLS minimum versions, cipher suites, and named groups, including X25519 and X25519MLKEM768, to align its TLS settings with your cluster’s security policy.
+- **Dedicated navigation entry for MLflow GenAI observability** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-20c2d6ce-858d-4cc1-8660-f13f97dd35cf)  
+    근거: Red Hat OpenShift AI provides an Agent observability entry under Observe & monitor in the dashboard navigation.
+- **Faster experiment traces overview for large-scale MLflow deployments** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-20c2d6ce-858d-4cc1-8660-f13f97dd35cf)  
+    근거: MLflow keeps the experiment traces overview page responsive on deployments with millions of traces, using denormalized trace, span, and assessment analytics columns together with optional SQL daily rollups.
+- **Workspace-aware artifact serving for multi-tenant MLflow deployments** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-20c2d6ce-858d-4cc1-8660-f13f97dd35cf)  
+    근거: You can enable workspace-validated artifact serving in MLflow by combining the existing --artifacts-only and --enable-workspaces flags with a --workspace-store-uri .
+- **Constant-memory, streaming artifact serving for MLflow** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-20c2d6ce-858d-4cc1-8660-f13f97dd35cf)  
+    근거: MLflow streams experiment and trace artifacts instead of buffering them in server memory, so tracking server memory use no longer scales with artifact size.
+- **Models-as-a-Service guardrails enforcement** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-7123adfc-8441-4ca4-b9c1-33251fad6b85)  
+    근거: Models-as-a-Service (MaaS) guardrails enforcement is now generally available as a feature in OpenShift AI 3.6.
+- **Known limitations for Models-as-a-Service guardrails** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-7123adfc-8441-4ca4-b9c1-33251fad6b85)  
+    근거: Streaming inference is not supported when output guardrails are configured.
+- **Loki-based showback for Models-as-a-Service is now generally available** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-7123adfc-8441-4ca4-b9c1-33251fad6b85)  
+    근거: The Loki-based usage logs pipeline for Models-as-a-Service (MaaS) showback is now generally available.
+- **Red Hat OpenShift AI Monitoring Stack** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#model-and-agent-observability-new-features-and-enhancements)  
+    근거: The centralized platform observability stack, including metrics, traces, and built-in alerts, is now generally available.
+- **Shared persistent storage for model-cache weights** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-af3d22cf-3ffc-4354-836f-367cc6247392)  
+    근거: You can configure a namespace-scoped model cache to store imported model weights on a persistent volume claim (PVC) that serving workloads share.
+- **KServe client request audit logging — InferenceService** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-af3d22cf-3ffc-4354-836f-367cc6247392)  
+    근거: You can now enable audit logging for InferenceService workloads that are exposed through OpenShift Routes.
+- **ClusterServingRuntime support for simplified model deployment** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#serving-orchestration-new-features-and-enhancements)  
+    근거: OpenShift AI now includes cluster-scoped ClusterServingRuntime (CSR) resources as the default mechanism for delivering platform-managed model serving runtimes.
+- **Central TLS profile consistency** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#tls-new-features-and-enhancements)  
+    근거: Supported OpenShift AI 3.6 components inherit TLS settings from the cluster-wide TLS security profile configured on your OpenShift cluster.
+- **GitHub Copilot support in code-server workbenches** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#release-note-workbenches-new-features-3-6)  
+    근거: Red Hat OpenShift AI 3.6 introduces GitHub Copilot support in code-server workbench images.
+- **Multi-architecture workbench image support** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#release-note-workbenches-new-features-3-6)  
+    근거: Red Hat OpenShift AI workbench images now support both x86_64 and ARM64 (aarch64) architectures, enabling you to run workbenches on ARM-based platforms such as AWS Graviton and NVIDIA Grace Hopper.
+- **New minimal workbench images** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#release-note-workbenches-new-features-3-6)  
+    근거: OpenShift AI 3.6 introduces two new CPU-based minimal workbench images designed for flexibility and customization:
+- **Disconnected environment support** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#release-note-workbenches-new-features-3-6)  
+    근거: The new minimal workbench images are available for disconnected Red Hat OpenShift AI installations.
+- **OpenShell for AI agent workloads (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#agent-ops-technology-preview)  
+    근거: OpenShift AI 3.6 introduces OpenShell as a Technology Preview.
+- **OpenShell deployment on OpenShift AI (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#agent-ops-technology-preview)  
+    근거: OpenShell is available as a Technology Preview in Red Hat OpenShift AI 3.6.
+- **OpenShell deployment with the Kubernetes compute driver (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#agent-ops-technology-preview)  
+    근거: This deployment method is available as a Technology Preview.
+- **OpenShell installation on a restricted network (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#agent-ops-technology-preview)  
+    근거: In Red Hat OpenShift AI 3.6, administrators can install OpenShell on a restricted network as a Technology Preview.
+- **Standalone OpenShell administration dashboard (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#agent-ops-technology-preview)  
+    근거: The dashboard is available as a Technology Preview in Red Hat OpenShift AI 3.6.
+- **OpenShell RPM packages for RHEL 9 (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#agent-ops-technology-preview)  
+    근거: OpenShell RPM packages are available as a Technology Preview for Red Hat Enterprise Linux 9 under Red Hat OpenShift AI and Red Hat AI Enterprise entitlements.
+- **Workload visibility in the dashboard (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-59790270-c206-45a9-9110-7000155c558a)  
+    근거: As a Technology Preview in OpenShift AI 3.6, the dashboard includes a new Workloads tab on the Infrastructure page ( Observe & monitor > Infrastructure > Workloads ) that provides workload visibility for data scientists.
+- **Gateway API ingress sharding for workbenches (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-59790270-c206-45a9-9110-7000155c558a)  
+    근거: Administrators can configure GatewayConfig.spec.additionalIngresses[] to expose workbenches through administrator-managed ingress shards.
+- **MIG allocation with DRA partitionable devices (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-59790270-c206-45a9-9110-7000155c558a)  
+    근거: Hardware profiles support NVIDIA Multi-Instance GPU (MIG) allocation through the Kubernetes Dynamic Resource Allocation (DRA) framework.
+- **GPU allocation and utilization showback metrics with Kueue (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-59790270-c206-45a9-9110-7000155c558a)  
+    근거: Kueue workload management exposes GPU allocation and utilization metrics that you can use to attribute GPU costs to the teams that consume them, for showback and chargeback reporting.
+- **Skill Registry for managing AI agent skills** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-hub-technology-preview-features)  
+    근거: The Skill Registry provides a central, governed location where you can register, discover, version, and download agent skills.
+- **Benchmark collections in the Evaluations Dashboard** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-3e0f1f4a-0612-4267-9652-5ded0c947fbd)  
+    근거: OpenShift AI dashboard now provides groups of benchmarks with tested metrics, thresholds, and weights that you can run against a model.
+- **EvalHub failure diagnostics for evaluation jobs** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-3e0f1f4a-0612-4267-9652-5ded0c947fbd)  
+    근거: You can now view detailed failure information and execution logs for failed evaluation jobs directly in the OpenShift AI dashboard.
+- **OpenTelemetry execution traces for the EvalHub adapter framework** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-3e0f1f4a-0612-4267-9652-5ded0c947fbd)  
+    근거: You can now view distributed traces for evaluation jobs run through the EvalHub Python SDK adapter framework.
+- **Evaluation-domain metrics in EvalHub** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-3e0f1f4a-0612-4267-9652-5ded0c947fbd)  
+    근거: EvalHub provides evaluation-domain metrics through Prometheus and OpenTelemetry as a Technology Preview.
+- **EvalHub controller exposes metrics and distributed traces for reconciliation observability** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-3e0f1f4a-0612-4267-9652-5ded0c947fbd)  
+    근거: The EvalHub Kubernetes controller exposes OpenTelemetry and Prometheus metrics and OpenTelemetry distributed traces for its reconciliation loop.
+- **Graph-based retrieval in AutoRAG (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#autorag-technology-preview-features)  
+    근거: Graph-based retrieval with Neo4j is available as a Technology Preview in AutoRAG.
+- **AutoRAG starter kits for application deployment (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#autorag-technology-preview-features)  
+    근거: Application deployment with the starter kit is a Technology Preview capability; the dashboard does not provide a one-click deployment action.
+- **Data Registry API for data asset registration and discovery** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#technology-preview-features-3-6-ga-data-registry-api-for-data-asset-registration-and-discovery)  
+    근거: In OpenShift AI 3.6, the Data Registry API is available as a Technology Preview.
+- **Data asset registration and discovery in the dashboard** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#technology-preview-features-3-6-ga-data-asset-registration-and-discovery-in-the-dashboard)  
+    근거: In OpenShift AI 3.6, you can register, browse, search, and filter data assets in the dashboard as a Technology Preview.
+- **Multimodal-Aware Prefix Cache Routing in llm-d** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-technology-preview-features)  
+    근거: Platform Operators running multimodal models can route requests containing shared images, audio, or video to pods that already hold the corresponding key-value (KV) cache entries.
+- **Wide EP for llm-d on OpenShift + NVIDIA** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-technology-preview-features)  
+    근거: Platform Operators can deploy large Mixture-of-Experts (MoE) models across multiple NVIDIA GPU nodes using wide expert parallelism (EP).
+- **MPI support for TrainJobs in Kubeflow Trainer v2 (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-a22820ee-9226-43a1-96ab-8411388ef08a)  
+    근거: As a Technology Preview in OpenShift AI 3.6, you can run Message Passing Interface (MPI) workloads in Distributed Workloads by using Kubeflow Trainer v2 (KFTv2).
+- **Document attachments in the Gen AI Studio playground** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#gen-ai-studio-technology-preview-features)  
+    근거: You can now attach text-based documents to a chat message in the Gen AI Studio playground, and then ask the model questions about the content.
+- **CodeFlare SDK multi-worker group support** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#technology-preview-features-3-6-ga-codeflare-sdk-multi-worker-group-support)  
+    근거: In OpenShift AI 3.6, you can use the CodeFlare SDK to create Ray clusters with multiple heterogeneous worker groups as a Technology Preview.
+- **MaaS supports flexible multi-tenant deployments (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#unique_0)  
+    근거: As a Technology Preview, Red Hat OpenShift AI gives you more control over tenant routing, health monitoring, API key cleanup, and external model access.
+- **Manage external models and provider configurations in the dashboard** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#unique_0)  
+    근거: Use the Red Hat OpenShift AI dashboard to create, view, update, and delete external model registrations and provider configurations without using the CLI.
+- **MaaS Portal for self-service model access** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#unique_0)  
+    근거: Organization users sign in to the MaaS Portal with single sign-on and browse the models that their subscriptions entitle them to, view model endpoints, create and revoke their own API keys, and review their own usage.
+- **Embedding model serving via MaaS governance** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#unique_0)  
+    근거: Red Hat OpenShift AI 3.6 introduces Technology Preview support for embedding model serving through Models-as-a-Service (MaaS) governance, enabling authentication, rate limiting, and quota management for embedding models.
+- **Inference priority for Model as a Service subscriptions** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#unique_0)  
+    근거: You can set inference priority on Model as a Service (MaaS) subscriptions to control scheduling order for inference requests on shared graphics processing unit (GPU) resources.
+- **Praxis ExtProc for Models-as-a-Service** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#unique_0)  
+    근거: Praxis ExtProc is now enabled automatically when you upgrade to Red Hat OpenShift AI 3.6, replacing the legacy inference payload processing (IPP) component in Models-as-a-Service (MaaS) deployments.
+- **Multi-cluster model access across OpenShift AI clusters** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-3accbfeb-ad50-4301-865d-2d3fea75baa7)  
+    근거: Provider administrators can enroll multiple OpenShift AI clusters and expose model deployments on those clusters through one stable HTTPS entry endpoint.
+- **Confidential model serving** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-3accbfeb-ad50-4301-865d-2d3fea75baa7)  
+    근거: Confidential model serving is available as a Technology Preview feature for InferenceService and LLMInferenceService deployments.
+- **Audio watermarking for generated speech (Technology Preview)** [self-managed 3.6] TP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-3accbfeb-ad50-4301-865d-2d3fea75baa7)  
+    근거: This feature is a Technology Preview.
+- **Docling performance guidance for production workloads** [self-managed 3.6] DP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#gen-ai-studio-developer-preview-features)  
+    근거: As a Developer Preview feature, comprehensive performance guidance is now available for deploying Docling document processing workloads on Red Hat OpenShift AI.
+- **Gen AI Studio agent configurations as callable API services** [self-managed 3.6] DP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#gen-ai-studio-developer-preview-features)  
+    근거: As a Developer Preview feature, you can now deploy an agent configuration built in the Gen AI Studio playground as a running, callable API service by using Red Hat build of Agent Sandbox.
+- **Text-to-Speech Serving Through llm-d** [self-managed 3.6] DP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-developer-preview-features)  
+    근거: Platform Operators can deploy text-to-speech models through llm-d and serve audio output, including streaming, for multilingual voice, accessibility, and interactive voice applications.
+- **Image Generation and Editing Serving Through llm-d** [self-managed 3.6] DP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-developer-preview-features)  
+    근거: Platform Operators can deploy image generation and editing models through llm-d alongside text inference workloads.
+- **OGX architecture & API entry point update using Praxis** [self-managed 3.6] DP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-59cc010c-4710-4b52-ab2a-dffba612b4ee)  
+    근거: In Red Hat OpenShift AI 3.6, Praxis is introduced as a Developer Preview architecture where Praxis acts as the primary application entrypoint for /v1/responses and /v1/conversations , while OGX operates as a cluster-internal backend managing Files, Vector Stores, and RAG resources.
+- **Multi-model serving on shared infrastructure for predictive AI models** [self-managed 3.6] DP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#serving-orchestration-developer-preview-features)  
+    근거: Multi-model serving on shared pod infrastructure for predictive AI workloads is now available as a Developer Preview feature.
+- **Workbenches 2.0** [self-managed 3.6] DP ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#workbenches-developer-preview-features)  
+    근거: Red Hat OpenShift AI 3.6 introduces Workbenches 2.0, a new workbench architecture that you can evaluate alongside existing 1.x workbenches.
+- **Dashboard** [self-managed 3.6] GA (aarch64·ppc64le·s390x·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **AI Pipelines** [self-managed 3.6] GA (aarch64·ppc64le·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **↳ Argo Workflows** [self-managed 3.6] GA (aarch64·ppc64le·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **llm-d-router** [self-managed 3.6] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Feature Store (Feast)** [self-managed 3.6] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **KServe** [self-managed 3.6] GA (aarch64·ppc64le·s390x·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Red Hat AI Inference** [self-managed 3.6] GA (aarch64·ppc64le·s390x·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Kubeflow Trainer v2** [self-managed 3.6] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **KubeRay** [self-managed 3.6] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **OGX Operator** [self-managed 3.6] GA (aarch64·ppc64le·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **↳ OGX** [self-managed 3.6] GA (aarch64·ppc64le·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Model as a Service (MaaS)** [self-managed 3.6] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **MLflow** [self-managed 3.6] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **MLServer** [self-managed 3.6] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Spark Operator** [self-managed 3.6] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **↳ Spark** [self-managed 3.6] GA (aarch64·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **TrustyAI** [self-managed 3.6] GA (aarch64·ppc64le·s390x·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **↳ EvalHub** [self-managed 3.6] GA (aarch64·ppc64le·s390x·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **↳ NeMo Guardrails** [self-managed 3.6] GA (aarch64·ppc64le·s390x·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **AI Hub** [self-managed 3.6] GA (aarch64·ppc64le·s390x·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Kubeflow Notebook Controller** [self-managed 3.6] GA (aarch64·ppc64le·s390x·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **AutoML** [self-managed 3.6] TP (aarch64·ppc64le·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **AutoRAG** [self-managed 3.6] TP (aarch64·ppc64le·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Feature Store (Feast)** [self-managed 3.6] TP (ppc64le) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **KubeRay** [self-managed 3.6] TP (ppc64le) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **MLflow** [self-managed 3.6] TP (ppc64le) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **MLServer** [self-managed 3.6] TP (ppc64le) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **Spark Operator** [self-managed 3.6] TP (ppc64le) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **↳ Spark** [self-managed 3.6] TP (ppc64le) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+- **IBM Spyre Operator** [self-managed 3.6] GA (s390x) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+
+### 🔁 이름 변경 추정 (1)
+- **Distributed inference with llm-d → llm-d-router** [self-managed 3.5] GA (aarch64·x86_64) — 이전 표기로 복귀 — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+
+### ⬆️ 승격 (1)
+- **External model egress via inference gateway** [self-managed 3.6] GA (was TP) — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-7123adfc-8441-4ca4-b9c1-33251fad6b85)  
+    근거: This feature is now generally available.
+
+### ⚠️ Deprecated (7)
+- **DataScienceCluster v2 API deprecated** [self-managed 3.6] Deprecated — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-core-platform-support-removals)  
+    근거: The DataScienceCluster v2 API is deprecated in OpenShift AI 3.6.
+- **KServe Models-as-a-Service field deprecated** [self-managed 3.6] Deprecated — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-core-platform-support-removals)  
+    근거: The spec.components.kserve.modelsAsService field is deprecated and is not available in DataScienceCluster v3.
+- **The Inference Payload Processing (IPP) plugin for NeMo Guardrails is deprecated** [self-managed 3.6] Deprecated — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-abcc4d69-e970-4719-a4ab-7564bfe36115)  
+    근거: The MCPGatewayConfig field in the spec block of the NeMo Guardrails custom resource is deprecated and removed in Red Hat OpenShift AI 3.6 GA.
+- **Deprecation of support for Intel Gaudi accelerators** [self-managed 3.6] Deprecated — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-27ca70e2-e86f-4f8e-9011-c932ee14e727)  
+    근거: Support for Intel Gaudi accelerators is deprecated in Red Hat AI 3.6.
+- **Workbench images** [self-managed 3.6] Deprecated — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#deprecated-workbench-images-3-6)  
+    근거: The following content is being deprecated in OpenShift AI 3.6.
+- **Workbench image lifecycle stages and deprecation timeline** [self-managed 3.6] Deprecated — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#workbench-image-lifecycle-timeline)  
+    근거: Red Hat OpenShift AI uses a three-stage lifecycle policy for workbench images, providing clear timelines and migration paths as images are deprecated and removed from the product.
+- **↳ LM-Eval** [self-managed 3.6] Deprecated (aarch64·ppc64le·x86_64) — [문서](https://access.redhat.com/kb/rhoai-supported-configs)
+
+### ❌ Removed (5)
+- **Training Operator removed from DSC v3** [self-managed 3.6] Removed — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-core-platform-support-removals)  
+    근거: The trainingoperator component is removed from the DataScienceCluster v3 spec and status.
+- **Llama Stack Operator removed from DSC v3** [self-managed 3.6] Removed — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-core-platform-support-removals)  
+    근거: The llamastackoperator component is removed from the DataScienceCluster v3 spec and status.
+- **Workload Variant Autoscaler ( kserve.wva ) removed from DSC v3** [self-managed 3.6] Removed — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#ai-core-platform-support-removals)  
+    근거: Workload Variant Autoscaler (WVA) has been dropped.
+- **FMS Guardrails functionality is removed** [self-managed 3.6] Removed — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#GUID-abcc4d69-e970-4719-a4ab-7564bfe36115)  
+    근거: Red Hat OpenShift AI removes the deprecated FMS Guardrails and establishes NeMo Guardrails as the sole supported guardrailing solution.
+- **Removal of the Tech Preview feature Work Load Variant-autoscaling (WVA) from RHOAI product** [self-managed 3.6] Removed — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-support-removals)  
+    근거: Workload Varaint Autoscaling (WVA) is being removed.
+
+
 ## 2026-12-13
 
 ### 🔁 이름 변경 추정 (2)
