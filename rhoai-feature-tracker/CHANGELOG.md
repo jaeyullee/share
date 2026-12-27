@@ -1,5 +1,16 @@
 # RHOAI 변경 이력 (CHANGELOG)
 
+## 2026-12-27
+
+### 🆕 신규 (1)
+- **Standalone KEDA autoscaling for Distributed Inference with llm-d** [self-managed 3.6] GA ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#llm-d-new-features-and-enhancements)  
+    근거: You can now configure Kubernetes Event-Driven Autoscaling (KEDA) directly on an LLMInferenceService workload as a standalone autoscaling path, without deploying the Workload Variant Autoscaler (WVA).
+
+### 🗑️ 문서에서 제거 (1)
+- **Docling performance guidance for production workloads** [self-managed 3.6] DP (was DP) ⚠️rename? — [문서](https://docs.redhat.com/en/documentation/red_hat_openshift_ai/3.6/whats_new-red_hat_openshift_ai_3_6_release_notes#gen-ai-studio-developer-preview-features)  
+    근거: As a Developer Preview feature, comprehensive performance guidance is now available for deploying Docling document processing workloads on Red Hat OpenShift AI.
+
+
 ## 2026-12-20
 
 ### 🆕 신규 (127)
